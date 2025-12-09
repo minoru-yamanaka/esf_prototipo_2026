@@ -87,7 +87,7 @@ Fluxo do aluno:
 
 Abaixo está o link para acessar o **protótipo inicial** da plataforma ESF:  
 
-👉 **[🔗 Acessar Protótipo da Plataforma](#)**  
+👉 **[🔗 Acessar Protótipo da Plataforma]( https://minoru-yamanaka.github.io/esf_prototipo_2026/)**  
 
 <!-- *(Substitua o link acima pelo endereço real assim que o protótipo estiver publicado.)*   -->
 
