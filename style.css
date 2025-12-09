@@ -1,0 +1,851 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f9f9f9;
+    color: #555;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: #2D9CDB; /* Azul Claro */
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo-text span {
+    color: #888;
+    font-weight: 300;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    margin-right: 20px;
+    font-size: 14px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.lang {
+    font-size: 12px;
+    color: #555;
+    cursor: pointer;
+}
+
+.btn-login {
+    background-color: #5bc0de;
+    color: white;
+    padding: 8px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #3aaee0; /* Azul do Hero */
+    color: white;
+    text-align: center;
+    padding: 60px 0 140px 0; /* Padding inferior grande para os cartões sobreporem */
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    line-height: 1.5;
+}
+
+.btn-hero {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 10px 30px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.btn-hero:hover {
+    background-color: white;
+    color: #3aaee0;
+}
+
+/* Conteúdo Principal e Fundo com Padrão */
+.main-content {
+    background-color: #fcfcfc;
+    /* Aqui adicionaria o padrão de fundo (doodles) */
+    background-image: radial-gradient(#e0e0e0 1px, transparent 1px);
+    background-size: 20px 20px; /* Simulação simples do padrão */
+    padding-bottom: 50px;
+    padding-top: 100px;
+}
+
+/* Cartões */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: -80px; /* Puxa para cima para sobrepor o Hero */
+    margin-bottom: 60px;
+}
+
+.card {
+    background: white;
+    width: 45%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.card-image {
+    height: 200px;
+    background-position: center;
+    background-size: cover;
+}
+
+.card-footer {
+    background-color: #3aaee0;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Features */
+.features h2 {
+    text-align: center;
+    color: #3aaee0;
+    margin-bottom: 50px;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 Colunas */
+    gap: 40px;
+}
+
+.feature-item {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.icon-circle {
+    background-color: #3aaee0;
+    color: white;
+    min-width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.feature-text h3 {
+    color: #2D9CDB;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.feature-text p {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Parceiros */
+.partners {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 80px;
+    margin-bottom: 40px;
+    opacity: 0.6;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Responsividade Básica */
+@media (max-width: 768px) {
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 20px; /* Remove sobreposição no mobile */
+    }
+    .card {
+        width: 100%;
+    }
+    .features-grid {
+        grid-template-columns: 1fr; /* 1 Coluna no mobile */
+    }
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+
+/* --- ESTILOS DA PÁGINA DE LOGIN --- */
+
+/* Fundo geral da página de login */
+.login-page {
+    background-color: #fcfcfc;
+    /* Padrão de fundo (doodles) */
+    background-image: radial-gradient(#d0d0d0 1px, transparent 1px);
+    background-size: 30px 30px;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Barra lateral colorida esquerda */
+.left-decor {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 20px;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+}
+.left-decor .shape { height: 25%; width: 100%; border-top-right-radius: 20px; border-bottom-right-radius: 20px; }
+.left-decor .yellow { background-color: #f2c94c; }
+.left-decor .red { background-color: #eb5757; }
+.left-decor .green { background-color: #27ae60; }
+.left-decor .blue { background-color: #2f80ed; }
+
+/* Container Principal */
+.login-container {
+    display: flex;
+    width: 90%;
+    max-width: 1200px;
+    height: 80vh;
+    align-items: center;
+}
+
+/* Área do Formulário (Card Branco) */
+.login-form-area {
+    flex: 1;
+    z-index: 5;
+}
+
+.login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    max-width: 400px;
+    border: 1px solid #eee;
+}
+
+.login-logo {
+    font-size: 24px;
+    color: #2D9CDB;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.login-logo span { color: #888; font-weight: 300; }
+
+/* Alerta de Sessão Expirada */
+.alert-box {
+    background-color: #fbeaea;
+    color: #c0392b;
+    padding: 15px;
+    font-size: 13px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border: 1px solid #f5c6cb;
+}
+
+/* Inputs */
+.input-group { margin-bottom: 15px; }
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fdfdfd;
+    font-size: 14px;
+}
+/* Estilo específico para simular o input azulado do print */
+.input-group input[type="password"] {
+    background-color: #e8f0fe; 
+}
+
+/* Botão Acessar */
+.btn-acessar {
+    width: 100px;
+    padding: 10px;
+    background-color: #3aaee0;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+}
+.btn-acessar:hover { background-color: #2d9cdb; }
+
+.forgot-password {
+    display: block;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #3aaee0;
+    text-decoration: none;
+}
+
+/* Footer do Login */
+.login-footer {
+    margin-top: 40px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: #888;
+}
+.btn-cookies {
+    background: #ddd;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+/* --- Área Visual (Direita) --- */
+.login-hero-area {
+    flex: 1.5;
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Decorações Geométricas */
+.deco-circle {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border: 30px solid #ff3b5c; /* Círculo Vermelho */
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.deco-zigzag {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    width: 150px;
+    height: 20px;
+    background: repeating-linear-gradient(
+      -45deg,
+      #f2c94c,
+      #f2c94c 10px,
+      transparent 10px,
+      transparent 20px
+    );
+    z-index: 2;
+}
+
+.deco-dots {
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    width: 100px;
+    height: 100px;
+    background-image: radial-gradient(#000 2px, transparent 2px);
+    background-size: 15px 15px;
+    opacity: 0.5;
+}
+
+/* Imagem da Estudante */
+.student-image-container {
+    position: relative;
+    z-index: 2;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 10px solid transparent; /* Espaço caso queira borda */
+}
+
+.student-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%); /* Efeito preto e branco */
+}
+
+/* Fundo azul orgânico atrás da foto (simulado com border-radius) */
+.student-image-container::before {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: -20px;
+    bottom: -20px;
+    background-color: #3aaee0;
+    z-index: -1;
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+}
+
+/* Responsividade Mobile */
+@media (max-width: 900px) {
+    .login-hero-area {
+        display: none; /* Esconde a imagem em telas pequenas */
+    }
+    .login-container {
+        justify-content: center;
+    }
+}
+
+/* --- ESTILOS DO DASHBOARD (PAINEL) --- */
+
+.dashboard-page {
+    background-color: #fcfcfc;
+    /* Reutiliza o mesmo padrão de fundo */
+    background-image: radial-gradient(#d0d0d0 1px, transparent 1px);
+    background-size: 30px 30px;
+    min-height: 100vh;
+}
+
+/* Header do Dashboard */
+.dash-header {
+    background: white;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+
+.dash-header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dash-left {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.dash-nav a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    margin-right: 15px;
+}
+.dash-nav a.active { font-weight: bold; color: #000; }
+
+.dash-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon-btn { color: #666; cursor: pointer; font-size: 16px; }
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+.avatar {
+    width: 35px;
+    height: 35px;
+    background-color: #ddd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Toggle Switch (Modo de edição) */
+.edit-mode {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    border-left: 1px solid #ccc;
+    padding-left: 15px;
+    margin-left: 10px;
+}
+.switch { position: relative; display: inline-block; width: 34px; height: 20px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; border-radius: 34px; }
+.slider:before { position: absolute; content: ""; height: 14px; width: 14px; left: 3px; bottom: 3px; background-color: white; transition: .4s; border-radius: 50%; }
+input:checked + .slider { background-color: #2196F3; }
+input:checked + .slider:before { transform: translateX(14px); }
+
+/* Conteúdo */
+.dashboard-content { padding-top: 30px; padding-bottom: 50px; }
+
+.welcome-section h1 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.support-banner img {
+    width: 100%;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+}
+
+/* Área de Cursos */
+.courses-section h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.filters-bar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.filter-group { display: flex; gap: 10px; }
+
+.form-select, .search-input, .btn-sort, .btn-view {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: white;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Cartão do Curso */
+.courses-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.course-card {
+    width: 300px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.course-img-header {
+    background-color: #2D9CDB; /* Azul do Moodle/ESF */
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+    flex-direction: column;
+}
+.course-img-header .big-icon { font-size: 40px; margin-bottom: 10px; }
+
+.course-body { padding: 15px; position: relative; }
+.course-category {
+    font-size: 11px;
+    color: #888;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 5px;
+}
+.course-title {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+}
+.dots-menu {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    color: #888;
+    cursor: pointer;
+}
+
+.dash-footer {
+    height: 50px;
+    background-color: #333;
+    margin-top: auto;
+}
+
+/* --- ESTILOS DA PÁGINA INTERNA DO CURSO --- */
+
+/* Ajuste no card do Dashboard para o botão */
+.course-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.btn-acesse {
+    background-color: #3aaee0;
+    color: white;
+    text-decoration: none;
+    padding: 6px 15px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background 0.2s;
+}
+
+.btn-acesse:hover {
+    background-color: #268bb5;
+}
+
+/* Área de Conteúdo do Curso */
+.course-content-area {
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+
+.breadcrumbs {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+/* Banner Azul do Curso */
+.course-banner {
+    background-color: #3aaee0;
+    height: 180px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+/* Efeito de curva no fundo do banner (opcional) */
+.course-banner::after {
+    content: '';
+    position: absolute;
+    right: -50px;
+    top: -50px;
+    width: 300px;
+    height: 300px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 50%;
+}
+
+.banner-text h1 {
+    font-size: 28px;
+    background: rgba(0,0,0,0.1); /* Fundo sutil no texto conforme imagem */
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+
+.banner-logo {
+    font-size: 40px;
+    font-weight: bold;
+    opacity: 0.9;
+}
+.banner-logo span { font-weight: 300; }
+
+/* Menu de Abas (Tabs) */
+.course-tabs {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.course-tabs a {
+    text-decoration: none;
+    color: #555;
+    padding-bottom: 10px;
+    font-size: 14px;
+    border-bottom: 2px solid transparent;
+}
+
+.course-tabs a.active, .course-tabs a:hover {
+    color: #3aaee0;
+    border-bottom: 2px solid #3aaee0;
+    font-weight: bold;
+}
+
+/* Lista de Módulos */
+.course-modules {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.module-item {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px; /* Bordas levemente arredondadas */
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: box-shadow 0.2s;
+    border-left: 4px solid transparent; /* Preparação para hover */
+}
+
+.module-item:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border-left: 4px solid #3aaee0; /* Detalhe azul ao passar o mouse */
+}
+
+.module-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #444;
+    font-weight: 500;
+}
+
+.module-header i {
+    color: #3aaee0; /* Cor da setinha */
+    font-size: 14px;
+}
+
+.expand-text {
+    font-size: 12px;
+    color: #3aaee0;
+}
+
+/* --- ÁREA DE CERTIFICAÇÃO --- */
+
+.certification-area {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-top: 30px; /* Espaço acima */
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    border-left: 5px solid #3aaee0; /* Faixa verde lateral */
+}
+
+.cert-icon {
+    font-size: 40px;
+    color: #f2c94c; /* Cor dourada/amarela para o troféu/medalha */
+    width: 60px;
+    text-align: center;
+}
+
+.cert-info {
+    flex: 1; /* Ocupa o espaço disponível no meio */
+    padding: 0 20px;
+}
+
+.cert-info h3 {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.cert-info p {
+    color: #666;
+    font-size: 14px;
+}
+
+.btn-certificacao {
+    background-color: #3aaee0; /* Verde Sucesso */
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 50px; /* Botão arredondado */
+    font-weight: bold;
+    font-size: 14px;
+    transition: transform 0.2s, background-color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap; /* Impede que o texto quebre linha */
+}
+
+.btn-certificacao:hover {
+    background-color: #3aaee0;
+    transform: translateY(-2px); /* Leve efeito de subida */
+    box-shadow: 0 4px 10px rgba(39, 174, 96, 0.3);
+}
+
+/* Responsividade para telemóvel */
+@media (max-width: 768px) {
+    .certification-area {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    .cert-info {
+        padding: 0;
+    }
+    .btn-certificacao {
+        width: 100%;
+        justify-content: center;
+    }
+}

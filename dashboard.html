@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel - ESF Online</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+
+    <header class="dash-header">
+        <div class="container dash-header-content">
+            <div class="dash-left">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i> esf<span>online</span>
+                </div>
+                <nav class="dash-nav">
+                    <a href="#" class="active">Página inicial</a>
+                    <a href="#">Meus cursos</a>
+                    <a href="#">Administração do site</a>
+                    <a href="#">FAQ</a>
+                </nav>
+            </div>
+            
+            <div class="dash-right">
+                <i class="fas fa-search icon-btn"></i>
+                <i class="fas fa-bell icon-btn"></i>
+                <i class="fas fa-comment icon-btn"></i>
+                
+                <div class="user-profile">
+                    <span class="avatar">MY</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+
+                <div class="edit-mode">
+                    <span>Modo de edição</span>
+                    <label class="switch">
+                        <input type="checkbox">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container dashboard-content">
+        
+        <div class="welcome-section">
+            <h1>Olá, Minoru! 👋</h1>
+        </div>
+
+        <div class="support-banner">
+            <img src="https://via.placeholder.com/1140x200/ffffff/000000?text=Banner+Siga+Comente+Compartilhe+-+Placeholder" alt="Banner Apoio">
+        </div>
+
+        <section class="courses-section">
+            <h2>Resumo dos cursos</h2>
+
+            <div class="filters-bar">
+                <div class="filter-group">
+                    <select class="form-select">
+                        <option>Todas</option>
+                    </select>
+                    <input type="text" class="search-input" placeholder="Buscar">
+                </div>
+                <div class="filter-group right">
+                    <button class="btn-sort">Ordenar por nome do curso</button>
+                    <button class="btn-view">Cartão</button>
+                </div>
+            </div>
+
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-img-header">
+                        <i class="fas fa-graduation-cap big-icon"></i>
+                        <span>esf <strong>online</strong></span>
+                    </div>
+                    <div class="course-body">
+                        <span class="course-category">ESF Online - Da lousa ao moodle</span>
+                        <h3 class="course-title">Formação da Equipe</h3>
+                        
+                        <div class="course-actions">
+                            <a href="curso-detalhes.html" class="btn-acesse">ACESSAR</a>
+                            
+                            <div class="dots-menu"><i class="fas fa-ellipsis-v"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="dash-footer">
+        </footer>
+
+</body>
+</html>
